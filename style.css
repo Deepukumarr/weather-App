@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #56ccf2, #2f80ed);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+.title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #2f80ed;
+}
+
+.search-box {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 10px 15px;
+    border: 2px solid #2f80ed;
+    border-radius: 10px 0 0 10px;
+    outline: none;
+    font-size: 1rem;
+}
+
+.search-box .btn {
+    background: #2f80ed;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 0 10px 10px 0;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+
+.search-box .btn:hover {
+    background: #1c5db4;
+}
+
+.weather-card {
+    margin-top: 20px;
+    background: #f2f8ff;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.icon-section {
+    margin-bottom: 15px;
+}
+
+.icon {
+    width: 80px;
+    height: 80px;
+}
+
+.details p {
+    font-size: 1.1rem;
+    margin: 10px 0;
+    color: #333;
+}
